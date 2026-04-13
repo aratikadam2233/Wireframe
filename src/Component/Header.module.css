@@ -1,0 +1,11 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background-color: #282c34;
+  color: rgb(161, 209, 183);
+}
+
+button {
+  margin: 0 5px;
+}

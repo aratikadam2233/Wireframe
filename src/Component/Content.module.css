@@ -1,0 +1,14 @@
+.content {
+  flex: 1;
+  padding: 50px;
+  background-color: rgb(171, 195, 250);
+}
+button{
+    color: black;
+}
+p{
+    color: black;
+}
+h1{
+    color: black;
+}
